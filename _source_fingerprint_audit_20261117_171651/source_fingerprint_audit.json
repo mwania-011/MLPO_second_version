@@ -1,0 +1,230 @@
+{
+  "audit": "mlpo_v5_source_artifact_fingerprint_audit",
+  "checkpoint_path": "C:\\Users\\chosun\\Desktop\\MLPO\\MLPO-v4-GitHub\\results_stage_c_adapter_tanh_T2_20261024\\seed_20261017\\stage_c\\best.pt",
+  "checkpoint_sha256_actual": "8231701c053ee093d36ab5f3a8b2817af347e1a4d4ed0fd06b39c7915eedef74",
+  "checks": [
+    {
+      "check": "receiver_report_exists",
+      "detail": "C:\\Users\\chosun\\Desktop\\MLPO\\MLPO-v5-GitHub\\results_v5\\receiver_equivalence\\run_20261025_seed20261025\\receiver_equivalence.json",
+      "status": "PASS"
+    },
+    {
+      "check": "checkpoint_exists",
+      "detail": "C:\\Users\\chosun\\Desktop\\MLPO\\MLPO-v4-GitHub\\results_stage_c_adapter_tanh_T2_20261024\\seed_20261017\\stage_c\\best.pt",
+      "status": "PASS"
+    },
+    {
+      "check": "dataset_root_exists",
+      "detail": "C:\\Users\\chosun\\Desktop\\MLPO\\MLPO-v4-GitHub\\data",
+      "status": "PASS"
+    },
+    {
+      "check": "report_is_object",
+      "detail": "Top-level JSON object",
+      "status": "PASS"
+    },
+    {
+      "check": "report_has_checkpoint_sha256_before",
+      "detail": "Required field checkpoint_sha256_before",
+      "status": "PASS"
+    },
+    {
+      "check": "report_has_checkpoint_sha256_after",
+      "detail": "Required field checkpoint_sha256_after",
+      "status": "PASS"
+    },
+    {
+      "check": "report_has_projection_matrix",
+      "detail": "Required field projection_matrix",
+      "status": "PASS"
+    },
+    {
+      "check": "report_has_dataset_fingerprint_before",
+      "detail": "Required field dataset_fingerprint_before",
+      "status": "PASS"
+    },
+    {
+      "check": "report_has_dataset_fingerprint_after",
+      "detail": "Required field dataset_fingerprint_after",
+      "status": "PASS"
+    },
+    {
+      "check": "checkpoint_hash_matches_report_before",
+      "detail": "expected=8231701c053ee093d36ab5f3a8b2817af347e1a4d4ed0fd06b39c7915eedef74 actual=8231701c053ee093d36ab5f3a8b2817af347e1a4d4ed0fd06b39c7915eedef74",
+      "status": "PASS"
+    },
+    {
+      "check": "checkpoint_hash_matches_report_after",
+      "detail": "expected=8231701c053ee093d36ab5f3a8b2817af347e1a4d4ed0fd06b39c7915eedef74 actual=8231701c053ee093d36ab5f3a8b2817af347e1a4d4ed0fd06b39c7915eedef74",
+      "status": "PASS"
+    },
+    {
+      "check": "checkpoint_is_object",
+      "detail": "Loaded checkpoint is a dictionary",
+      "status": "PASS"
+    },
+    {
+      "check": "checkpoint_config_exists",
+      "detail": "Embedded config dictionary",
+      "status": "PASS"
+    },
+    {
+      "check": "checkpoint_model_state_exists",
+      "detail": "Embedded model state dictionary",
+      "status": "PASS"
+    },
+    {
+      "check": "checkpoint_is_stage_c",
+      "detail": "stage='C'",
+      "status": "PASS"
+    },
+    {
+      "check": "checkpoint_matrix_seed_exists",
+      "detail": "matrix_seed present",
+      "status": "PASS"
+    },
+    {
+      "check": "report_matrix_is_object",
+      "detail": "projection_matrix object",
+      "status": "PASS"
+    },
+    {
+      "check": "matrix_seed_matches_report",
+      "detail": "checkpoint=71017; report=71017",
+      "status": "PASS"
+    },
+    {
+      "check": "report_matrix_shape",
+      "detail": "shape=[64, 64]",
+      "status": "PASS"
+    },
+    {
+      "check": "report_matrix_dtype",
+      "detail": "dtype='torch.int64'",
+      "status": "PASS"
+    },
+    {
+      "check": "report_modulus",
+      "detail": "q=17",
+      "status": "PASS"
+    },
+    {
+      "check": "checkpoint_matrix_exists",
+      "detail": "model['operator.A'] is a tensor",
+      "status": "PASS"
+    },
+    {
+      "check": "checkpoint_matrix_dtype",
+      "detail": "dtype=torch.int64",
+      "status": "PASS"
+    },
+    {
+      "check": "checkpoint_matrix_shape",
+      "detail": "shape=[64, 64]",
+      "status": "PASS"
+    },
+    {
+      "check": "matrix_elementwise_matches_seed",
+      "detail": "Checkpoint operator.A equals historical torch.randint(seed, q, (64,64), int64) matrix",
+      "status": "PASS"
+    },
+    {
+      "check": "matrix_hash_matches_report",
+      "detail": "expected='1da62cb95291f29bc10243788f8d744b23eea7b1bb81d538cc5369610e9d19c7'; actual=1da62cb95291f29bc10243788f8d744b23eea7b1bb81d538cc5369610e9d19c7",
+      "status": "PASS"
+    },
+    {
+      "check": "cifar10_test_count",
+      "detail": "examples=10000",
+      "status": "PASS"
+    },
+    {
+      "check": "report_dataset_fingerprints_are_objects",
+      "detail": "before/after fingerprints are objects",
+      "status": "PASS"
+    },
+    {
+      "check": "report_dataset_fingerprints_unchanged",
+      "detail": "Before and after dataset fingerprints are identical",
+      "status": "PASS"
+    },
+    {
+      "check": "dataset_count_matches",
+      "detail": "10000",
+      "status": "PASS"
+    },
+    {
+      "check": "dataset_image_shape",
+      "detail": "[10000, 32, 32, 3]",
+      "status": "PASS"
+    },
+    {
+      "check": "dataset_image_dtype",
+      "detail": "uint8",
+      "status": "PASS"
+    },
+    {
+      "check": "dataset_raw_images_sha256_matches_report",
+      "detail": "expected='f9b1e2130bab680db56eb06d886f7f1ad0f1183907ceff4659d1735c890f5b04'; actual=f9b1e2130bab680db56eb06d886f7f1ad0f1183907ceff4659d1735c890f5b04",
+      "status": "PASS"
+    },
+    {
+      "check": "dataset_labels_sha256_matches_report",
+      "detail": "expected='cbb7365de8ed11f05cc4c3a1e7f78144127c5e851efd83762fb18202461230bb'; actual=cbb7365de8ed11f05cc4c3a1e7f78144127c5e851efd83762fb18202461230bb",
+      "status": "PASS"
+    },
+    {
+      "check": "dataset_combined_sha256_matches_report",
+      "detail": "expected='e54a434ec35094516eacbaac0f2f9550358d985e9d1f71b47d41d333c15ba304'; actual=e54a434ec35094516eacbaac0f2f9550358d985e9d1f71b47d41d333c15ba304",
+      "status": "PASS"
+    }
+  ],
+  "dataset_fingerprints_actual": {
+    "combined_sha256": "e54a434ec35094516eacbaac0f2f9550358d985e9d1f71b47d41d333c15ba304",
+    "dataset": "torchvision.datasets.CIFAR10(train=False)",
+    "examples": 10000,
+    "image_dtype": "uint8",
+    "image_shape": [
+      10000,
+      32,
+      32,
+      3
+    ],
+    "labels_sha256": "cbb7365de8ed11f05cc4c3a1e7f78144127c5e851efd83762fb18202461230bb",
+    "raw_images_sha256": "f9b1e2130bab680db56eb06d886f7f1ad0f1183907ceff4659d1735c890f5b04"
+  },
+  "dataset_root": "C:\\Users\\chosun\\Desktop\\MLPO\\MLPO-v4-GitHub\\data",
+  "fingerprint_comparisons": {
+    "combined_sha256": {
+      "actual": "e54a434ec35094516eacbaac0f2f9550358d985e9d1f71b47d41d333c15ba304",
+      "expected": "e54a434ec35094516eacbaac0f2f9550358d985e9d1f71b47d41d333c15ba304",
+      "status": "PASS"
+    },
+    "labels_sha256": {
+      "actual": "cbb7365de8ed11f05cc4c3a1e7f78144127c5e851efd83762fb18202461230bb",
+      "expected": "cbb7365de8ed11f05cc4c3a1e7f78144127c5e851efd83762fb18202461230bb",
+      "status": "PASS"
+    },
+    "projection_matrix_sha256_int64_cpu": {
+      "actual": "1da62cb95291f29bc10243788f8d744b23eea7b1bb81d538cc5369610e9d19c7",
+      "expected": "1da62cb95291f29bc10243788f8d744b23eea7b1bb81d538cc5369610e9d19c7",
+      "status": "PASS"
+    },
+    "raw_images_sha256": {
+      "actual": "f9b1e2130bab680db56eb06d886f7f1ad0f1183907ceff4659d1735c890f5b04",
+      "expected": "f9b1e2130bab680db56eb06d886f7f1ad0f1183907ceff4659d1735c890f5b04",
+      "status": "PASS"
+    }
+  },
+  "limitations": [
+    "A successful fingerprint audit is provenance evidence, not a production security guarantee.",
+    "The V4 direct receiver path remains available; V5 masking is not enforced as the sole path.",
+    "Python session objects do not provide a hardened key boundary."
+  ],
+  "matrix_seed": 71017,
+  "receiver_report_path": "C:\\Users\\chosun\\Desktop\\MLPO\\MLPO-v5-GitHub\\results_v5\\receiver_equivalence\\run_20261025_seed20261025\\receiver_equivalence.json",
+  "schema_version": 1,
+  "source_revision": "53c7970d3cdbdb407a052f764db5f58e5b673745",
+  "status": "PASS",
+  "timestamp_utc": "2026-11-17T08:16:56.708024+00:00"
+}

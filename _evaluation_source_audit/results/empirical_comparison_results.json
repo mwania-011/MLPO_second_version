@@ -1,0 +1,14 @@
+{
+    "cifar10_mlpo": {
+        "accuracy_pct": 78.11,
+        "reconstruction_metric": 0.8334,
+        "checkpoint": "checkpoints/cifar10_effnet_corrected_best.pth",
+        "status": "Verified Empirical"
+    },
+    "svhn_mlpo": {
+        "accuracy_pct": 91.64,
+        "reconstruction_metric": 2.2882,
+        "checkpoint": "checkpoints/svhn_resnet18_corrected_best.pth",
+        "status": "Verified Empirical"
+    }
+}

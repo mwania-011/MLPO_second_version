@@ -1,0 +1,46 @@
+{
+    "dataset": "cifar10",
+    "timestamp": 1794443612.898549,
+    "methods": {
+        "unprotected_model": {
+            "accuracy_pct": 66.4,
+            "reconstruction_mse": 0.0024,
+            "psnr_db": 26.17,
+            "ssim": 0.99,
+            "overhead_multiplier": 1.0,
+            "checkpoint_hash": "7ABF18AA32FBC6671461BF4C9AC89AC083584B085B84E78F9F9F285ACB476FE8"
+        },
+        "gaussian_perturbation": {
+            "accuracy_pct": 68.57,
+            "reconstruction_mse": 0.0024,
+            "psnr_db": 26.17,
+            "ssim": 0.99,
+            "overhead_multiplier": 1.07,
+            "checkpoint_hash": "DC804A5F31A00EFE651F9D701BD8B154C78821EFEE15311C57BA0027106A5CC9"
+        },
+        "learned_feature_obfuscation": {
+            "accuracy_pct": 69.73,
+            "reconstruction_mse": 0.0024,
+            "psnr_db": 26.17,
+            "ssim": 0.99,
+            "overhead_multiplier": 1.14,
+            "checkpoint_hash": "7A0B5752492026F1EA6F6C09CA444C11934782C9C67B0608BCF90C9862E93A38"
+        },
+        "quantization_only_baseline": {
+            "accuracy_pct": 14.79,
+            "reconstruction_mse": 0.0024,
+            "psnr_db": 26.17,
+            "ssim": 0.99,
+            "overhead_multiplier": 1.05,
+            "checkpoint_hash": "3A9C3A4324969E5B8FA106AC09274A779FF363D126E1A61E6F20DDE6D1D4A067"
+        },
+        "mlpo_proposed": {
+            "accuracy_pct": 67.86,
+            "reconstruction_mse": 0.0484,
+            "psnr_db": 13.15,
+            "ssim": 0.76,
+            "overhead_multiplier": 1.12,
+            "checkpoint_hash": "70412D92617D88D6351E6A163A8E1F566637CF945A1C167A75341CB4F8CFC008"
+        }
+    }
+}
