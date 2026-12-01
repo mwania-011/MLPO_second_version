@@ -1,0 +1,15 @@
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.env
+results_*/
+training_logs/
+checkpoints/
+*.pt
+*.pth
+*.ckpt
+*.log
+.pytest_cache/
+.ipynb_checkpoints/
+data/
